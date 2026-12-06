@@ -1,0 +1,51 @@
+# Compiled Java files & build output folders
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+out/
+out-test/
+bin/
+build/
+target/
+dist/
+
+# Runtime CSV persistence data (auto-seeded on first launch)
+data/
+
+# IDE-specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+.gradle/
+.antigravity/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*.swo
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Sensitive credentials, keys & environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*credentials*
+*secret*
+*.token
